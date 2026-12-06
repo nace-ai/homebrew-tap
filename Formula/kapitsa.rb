@@ -7,16 +7,16 @@
 class Kapitsa < Formula
   desc "Fast local Qwen inference for Apple silicon, with an OpenAI-compatible server"
   homepage "https://github.com/nace-ai/kapitsa"
-  url "https://github.com/nace-ai/kapitsa/releases/download/v0.2.43/kapitsa-0.2.43-darwin-arm64.tar.gz"
-  version "0.2.43"
-  sha256 "c8f71e00932cde88ee251cd1ed8892034135fb51f6df985b084512406ccdb9ac"
+  url "https://github.com/nace-ai/kapitsa/releases/download/v0.2.44/kapitsa-0.2.44-darwin-arm64.tar.gz"
+  version "0.2.44"
+  sha256 "c476a7b8a1d48955f662d1330fefb9ba199492d2b92d51caf79daee3e25016f1"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/nace-ai/kapitsa/releases/download/v0.2.43"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "28d7465d570bf7abff4c2ccce7e96dc734fe587f57f6d4ced8c4f3fe953623c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "28d7465d570bf7abff4c2ccce7e96dc734fe587f57f6d4ced8c4f3fe953623c3"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "28d7465d570bf7abff4c2ccce7e96dc734fe587f57f6d4ced8c4f3fe953623c3"
+    root_url "https://github.com/nace-ai/kapitsa/releases/download/v0.2.44"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "242c865579b90a34e6386ac1ff6f64025f9448a5109df7be7b7b124bb8fdc084"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "242c865579b90a34e6386ac1ff6f64025f9448a5109df7be7b7b124bb8fdc084"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "242c865579b90a34e6386ac1ff6f64025f9448a5109df7be7b7b124bb8fdc084"
   end
 
   head do
